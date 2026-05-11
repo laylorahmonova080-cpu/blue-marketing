@@ -368,7 +368,8 @@ body {
 }
 .nav_list{
     display: flex;
-    flex-direction: column;
+    flex-direction                      git add .
+git commit -m "birinchi commit": column;
     padding-left: 10px;
     padding-top: 30px;
     overflow: hidden;
